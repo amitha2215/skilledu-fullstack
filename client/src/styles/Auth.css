@@ -1,0 +1,120 @@
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 0;
+  background: #f5f8ff;
+}
+
+.auth-container {
+  width: 380px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.auth-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2100ff;
+  margin-bottom: 25px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 1.5px solid #d8d8d8;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.auth-container input:focus {
+  border-color: #7f00ff;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #7f00ff, #ff007f);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-container button:hover {
+  opacity: 0.9;
+}
+
+.error-message {
+  background: #ffdddd;
+  padding: 10px;
+  font-size: 14px;
+  color: #c30000;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.success-message {
+  background: #d6ffe0;
+  padding: 10px;
+  font-size: 14px;
+  color: #007720;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f4ff;
+}
+
+.auth-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background: #4a63e7;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dash-buttons button {
+  width: 250px;
+  margin: 15px;
+  padding: 14px;
+  background: #4a63e7;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+

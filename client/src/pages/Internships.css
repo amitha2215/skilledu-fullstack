@@ -1,0 +1,58 @@
+/* src/pages/Internships.css */
+
+.internships-root {
+  /* you already have tailwind available, this is just extra fallback */
+}
+
+/* grid */
+.internships-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .internships-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .internships-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.internship-card {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* buttons */
+.btn-open,
+.btn-apply {
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.65rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+}
+
+.btn-open {
+  background: linear-gradient(90deg, #4f46e5, #d946ef);
+  color: white;
+}
+
+.btn-apply {
+  background: #ef476f;
+  color: white;
+}
+
+.btn-apply.applied {
+  background: #10b981;
+  cursor: default;
+  opacity: 0.95;
+}
